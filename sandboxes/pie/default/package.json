@@ -1,7 +1,7 @@
 {
   "type": "module",
   "scripts": {
-    "start": "vite"
+    "start": "node init && vite"
   },
   "dependencies": {
     "chart.js": "^4.0.0",
